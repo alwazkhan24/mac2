@@ -1,0 +1,53 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Hero */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: url('https://mcdonalds.com.pk/wp-content/uploads/2023/10/hero-banner.jpg') no-repeat center/cover;
+  height: 70vh;
+  color: white;
+  text-align: center;
+}
+.hero h2 {
+  font-size: 48px;
+  background: rgba(0,0,0,0.5);
+  padding: 20px;
+  border-radius: 10px;
+}
+
+/* Card Section */
+.card img {
+  height: 200px;
+  object-fit: cover;
+}
+.card-title {
+  font-size: 20px;
+}
+.card-text {
+  font-size: 14px;
+  color: #333;
+}
+
+/* Footer */
+.mcd-footer {
+  background-color: #000; /* black background */
+  font-size: 14px;
+}
+.mcd-footer h6 {
+  margin-bottom: 15px;
+}
+.mcd-footer ul li {
+  margin-bottom: 8px;
+}
+.mcd-footer ul li a:hover {
+  color: #ffc72c; /* McDonald's yellow */
+}
+.footer-bottom {
+  font-size: 13px;
+  color: #bbb;
+}
